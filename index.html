@@ -532,7 +532,12 @@ main {
 <!-- PHASE SWITCHER -->
 <div class="phase-bar">
   <div class="phase-inner">
-    <button class="phase-btn active" id="phase-btn-finalday" onclick="switchPhase('finalday',this)">
+    <button class="phase-btn active" id="phase-btn-hedge" onclick="switchPhase('hedge',this)">
+      <div class="phase-btn-label">News · Live</div>
+      <div class="phase-btn-title">The $3M Hedge</div>
+      <div class="phase-btn-sub">We hedged our own summit</div>
+    </button>
+    <button class="phase-btn" id="phase-btn-finalday" onclick="switchPhase('finalday',this)">
       <div class="phase-btn-label">TODAY ONLY</div>
       <div class="phase-btn-title">Final Day</div>
       <div class="phase-btn-sub">Ends midnight · $1,399 → $1,599</div>
@@ -604,6 +609,487 @@ main {
 <!-- MAIN -->
 <main>
 <div id="no-results">No match - try another name.</div>
+
+<!-- HEDGE STORY SURGE (LIVE) -->
+
+<div class="person-card" data-person="oliver" data-name="oliver jordan" data-phase="hedge">
+  <div class="card-top">
+    <div class="avatar">OJ</div>
+    <div><div class="person-name">Oliver Jordan</div><div class="person-role">Growth Marketing Manager</div></div>
+    <div class="tone-pill">Personal · Narrative</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-oliver-hedge">Here is my favorite thing we have ever done at NEXTPredict.
+
+We run the world's B2B prediction markets summit. So when we needed to protect our investment in it, we did not call an insurance broker. We used a prediction market.
+
+$12,000 on a Kalshi contract that pays us roughly $3M if more than half of JFK's inbound flights are canceled on 21 October, the day most of our attendees fly in. Susquehanna took the other side. The CFTC regulates it as a swap, not insurance, so there is no claims adjuster and no argument over cause. If the trigger hits, it pays.
+
+We built the whole conference around the idea that prediction markets are becoming real business infrastructure. This is us proving it on ourselves.
+
+Full story below.
+
+https://nextpredict.io/market-news/industry/tarek-mansour-nextpredict-flight-cancellation-hedge/
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-oliver-hedge',this)">Copy Post</button>
+    <span class="char-count" id="count-oliver-hedge"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="stuart" data-name="stuart crowley" data-phase="hedge">
+  <div class="card-top">
+    <div class="avatar">SC</div>
+    <div><div class="person-name">Stuart Crowley</div><div class="person-role">Commercial Oversight &amp; Brand</div></div>
+    <div class="tone-pill">Proud · Structured</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-stuart-hedge">A quick one I am proud of.
+
+NEXTPredict just became the case study for its own thesis.
+
+The setup: our summit is a multi-million dollar investment. The risk: a force majeure event grounding travel into New York. The move: a $12,000 hedge on Kalshi that pays around $3M if JFK loses more than half its inbound flights on 21 October. Susquehanna as market maker. Fully CFTC-regulated as a swap.
+
+Not a bet. Institutional risk transfer, the same category as an airline hedging fuel.
+
+This is the level of thinking we are bringing to Hudson Yards on 22-23 October.
+
+https://nextpredict.io/market-news/industry/tarek-mansour-nextpredict-flight-cancellation-hedge/
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-stuart-hedge',this)">Copy Post</button>
+    <span class="char-count" id="count-stuart-hedge"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="rory" data-name="rory credland" data-phase="hedge">
+  <div class="card-top">
+    <div class="avatar">RC</div>
+    <div><div class="person-name">Rory Credland</div><div class="person-role">Sales</div></div>
+    <div class="tone-pill">Sharp · Financial</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-rory-hedge">Insurance with the claims process removed.
+
+NEXTPredict hedged its summit with a $12,000 position on Kalshi that pays roughly $3M if more than half of JFK's inbound flights are canceled on 21 October. Susquehanna is pricing and holding the other side.
+
+The mechanics are the interesting part. This is a CFTC-regulated swap, not an insurance product. A parametric payout on a single measurable trigger. No adjuster, no dispute over cause. The market implies about a 0.4% probability, well below JFK's 2.3% baseline cancellation rate.
+
+Novel price discovery for risk that historically had no path to execution.
+
+https://nextpredict.io/market-news/industry/tarek-mansour-nextpredict-flight-cancellation-hedge/
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-rory-hedge',this)">Copy Post</button>
+    <span class="char-count" id="count-rory-hedge"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="will" data-name="will purchase" data-phase="hedge">
+  <div class="card-top">
+    <div class="avatar">WP</div>
+    <div><div class="person-name">Will Purchase</div><div class="person-role">Sales</div></div>
+    <div class="tone-pill">Analytical · Numbered</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-will-hedge">The NEXTPredict hedge, by the numbers:
+
+1. $12,000 premium paid
+2. ~$3M payout if triggered
+3. Trigger: more than 50% of JFK inbound flights canceled on 21 October
+4. Counterparty: Susquehanna, Kalshi's flagship market maker
+5. Structure: CFTC-regulated swap, not insurance
+6. Market-implied odds: ~0.4%, versus JFK's ~2.3% baseline
+
+One trade, protecting a multi-million dollar event against a single catastrophic risk. The clearest institutional use case for prediction markets I have seen.
+
+https://nextpredict.io/market-news/industry/tarek-mansour-nextpredict-flight-cancellation-hedge/
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-will-hedge',this)">Copy Post</button>
+    <span class="char-count" id="count-will-hedge"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="nikolai" data-name="nikolai dubikaytis" data-phase="hedge">
+  <div class="card-top">
+    <div class="avatar">ND</div>
+    <div><div class="person-name">Nikolai Dubikaytis</div><div class="person-role">Sales</div></div>
+    <div class="tone-pill">Momentum · Punchy</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-nikolai-hedge">$12,000 in. $3M of cover out.
+
+A conference about prediction markets just hedged itself with a prediction market.
+
+Kalshi built the contract. Susquehanna took the other side. The CFTC regulates it as a swap.
+
+This is where the industry is going, fast.
+
+https://nextpredict.io/market-news/industry/tarek-mansour-nextpredict-flight-cancellation-hedge/
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-nikolai-hedge',this)">Copy Post</button>
+    <span class="char-count" id="count-nikolai-hedge"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="georgia" data-name="georgia bloomer" data-phase="hedge">
+  <div class="card-top">
+    <div class="avatar">GB</div>
+    <div><div class="person-name">Georgia Bloomer</div><div class="person-role">Sales &amp; Commercial</div></div>
+    <div class="tone-pill">Commercial · Question Hook</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-georgia-hedge">What does a prediction markets conference do when it needs to protect its own investment?
+
+It uses a prediction market.
+
+NEXTPredict put $12,000 on a Kalshi contract that pays around $3M if more than half of JFK's inbound flights are canceled on 21 October, the main travel day before the summit. Susquehanna underwrote it. Regulated as a swap, not insurance.
+
+If you want to understand where institutional prediction markets are heading, this is the story to read.
+
+https://nextpredict.io/market-news/industry/tarek-mansour-nextpredict-flight-cancellation-hedge/
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-georgia-hedge',this)">Copy Post</button>
+    <span class="char-count" id="count-georgia-hedge"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="ross" data-name="ross stafford" data-phase="hedge">
+  <div class="card-top">
+    <div class="avatar">RS</div>
+    <div><div class="person-name">Ross Stafford</div><div class="person-role">Sales</div></div>
+    <div class="tone-pill">Ultra-Short · Direct</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-ross-hedge">We hedged our own summit.
+
+$12,000 on Kalshi. Roughly $3M payout if JFK grounds more than half its inbound flights on 21 October. Susquehanna on the other side.
+
+Prediction markets as business infrastructure, live.
+
+https://nextpredict.io/market-news/industry/tarek-mansour-nextpredict-flight-cancellation-hedge/
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-ross-hedge',this)">Copy Post</button>
+    <span class="char-count" id="count-ross-hedge"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="rhys" data-name="rhys jones" data-phase="hedge">
+  <div class="card-top">
+    <div class="avatar">RJ</div>
+    <div><div class="person-name">Rhys Jones</div><div class="person-role">Sales</div></div>
+    <div class="tone-pill">Networking · The Room</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-rhys-hedge">The best part of this story: the people who built the trade will be in the room.
+
+NEXTPredict hedged its summit with a $12,000 Kalshi contract worth about $3M if JFK loses half its inbound flights on 21 October. Susquehanna's Joe Grubb and Kalshi's Nicolas Hull both worked on it. Both are speaking at NEXTPredict NYC on 22-23 October.
+
+This is what the conversations at Hudson Yards actually sound like.
+
+https://nextpredict.io/market-news/industry/tarek-mansour-nextpredict-flight-cancellation-hedge/
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-rhys-hedge',this)">Copy Post</button>
+    <span class="char-count" id="count-rhys-hedge"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="mathias" data-name="mathias massoue" data-phase="hedge">
+  <div class="card-top">
+    <div class="avatar">MM</div>
+    <div><div class="person-name">Mathias Massoue</div><div class="person-role">Sales</div></div>
+    <div class="tone-pill">Forward-Looking · Big Picture</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-mathias-hedge">We just saw the future of corporate risk management, and it fit in a single trade.
+
+NEXTPredict hedged its summit for $12,000 on Kalshi, with around $3M of cover if JFK grounds more than half its inbound flights on 21 October. Susquehanna took the other side.
+
+Sportsbooks have hedged the World Cup. Small businesses have hedged the weather. Now a conference has hedged itself. As Kalshi's team put it, once people realize these hedges are possible, we will see a lot more of them. The only question is how many companies are already building one.
+
+https://nextpredict.io/market-news/industry/tarek-mansour-nextpredict-flight-cancellation-hedge/
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-mathias-hedge',this)">Copy Post</button>
+    <span class="char-count" id="count-mathias-hedge"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="neil" data-name="neil judson" data-phase="hedge">
+  <div class="card-top">
+    <div class="avatar">NJ</div>
+    <div><div class="person-name">Neil Judson</div><div class="person-role">Sales</div></div>
+    <div class="tone-pill">Industry First · Milestone</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-neil-hedge">A first for the industry.
+
+Kalshi is calling NEXTPredict's trade the first event-cancellation hedge of this size executed via block trade on its exchange. $12,000 premium, around $3M payout if more than half of JFK's inbound flights are canceled on 21 October, with Susquehanna as market maker.
+
+Milestones like this are how a category turns into an asset class. Proud to be part of the team that ran it.
+
+https://nextpredict.io/market-news/industry/tarek-mansour-nextpredict-flight-cancellation-hedge/
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-neil-hedge',this)">Copy Post</button>
+    <span class="char-count" id="count-neil-hedge"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="nicholas" data-name="nicholas giangreco" data-phase="hedge">
+  <div class="card-top">
+    <div class="avatar">NG</div>
+    <div><div class="person-name">Nicholas Giangreco</div><div class="person-role">Sales</div></div>
+    <div class="tone-pill">Institutional · Signal</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-nicholas-hedge">Signal for anyone tracking institutional adoption of prediction markets:
+
+NEXTPredict executed a block trade on Kalshi to hedge its summit. $12,000 for around $3M of cover against a JFK shutdown on 21 October. Susquehanna, Kalshi's first dedicated institutional market maker, priced the other side. Kalshi self-certified the contract type with the CFTC on 14 July.
+
+This is institutional infrastructure maturing in real time: block execution, a dedicated market maker, and a regulated swap for risk that previously had no venue.
+
+https://nextpredict.io/market-news/industry/tarek-mansour-nextpredict-flight-cancellation-hedge/
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-nicholas-hedge',this)">Copy Post</button>
+    <span class="char-count" id="count-nicholas-hedge"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="carolina" data-name="carolina duque" data-phase="hedge">
+  <div class="card-top">
+    <div class="avatar">CD</div>
+    <div><div class="person-name">Carolina Duque</div><div class="person-role">Sales &amp; Commercial</div></div>
+    <div class="tone-pill">Warm · Community</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-carolina-hedge">I love working in an industry that will happily test its own ideas on itself.
+
+NEXTPredict protected its summit with a $12,000 hedge on Kalshi that pays around $3M if JFK loses more than half its inbound flights on 21 October. Susquehanna took the other side. If something goes wrong, we can refund every attendee and still stand behind the event.
+
+That is what this community is building: tools that turn uncertainty into something you can actually plan around.
+
+https://nextpredict.io/market-news/industry/tarek-mansour-nextpredict-flight-cancellation-hedge/
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-carolina-hedge',this)">Copy Post</button>
+    <span class="char-count" id="count-carolina-hedge"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="alina" data-name="alina moskalova" data-phase="hedge">
+  <div class="card-top">
+    <div class="avatar">AM</div>
+    <div><div class="person-name">Alina Moskalova</div><div class="person-role">Sales</div></div>
+    <div class="tone-pill">Short · Warm</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-alina-hedge">A story worth sharing.
+
+NEXTPredict hedged its own summit with a $12,000 contract on Kalshi, worth about $3M if JFK grounds half its inbound flights on 21 October.
+
+A prediction markets conference, using a prediction market to protect itself. I think that is brilliant.
+
+https://nextpredict.io/market-news/industry/tarek-mansour-nextpredict-flight-cancellation-hedge/
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-alina-hedge',this)">Copy Post</button>
+    <span class="char-count" id="count-alina-hedge"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="klara" data-name="klara schoonraad" data-phase="hedge">
+  <div class="card-top">
+    <div class="avatar">KS</div>
+    <div><div class="person-name">Klara Schoonraad</div><div class="person-role">Conference Producer</div></div>
+    <div class="tone-pill">Behind the Scenes · Personal</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-klara-hedge">As one of the people who worries about everything that could go wrong with an event, this one made me smile.
+
+We cannot control the weather. A blizzard or a hurricane closing JFK on the main arrival day would be every producer's nightmare, and our standard venue insurance does not cover it.
+
+So NEXTPredict hedged it: $12,000 on Kalshi, around $3M if more than half of JFK's inbound flights are canceled on 21 October. If that happens, we can refund attendees and absorb the hit. Peace of mind, priced.
+
+https://nextpredict.io/market-news/industry/tarek-mansour-nextpredict-flight-cancellation-hedge/
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-klara-hedge',this)">Copy Post</button>
+    <span class="char-count" id="count-klara-hedge"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="olga" data-name="olga shemunya" data-phase="hedge">
+  <div class="card-top">
+    <div class="avatar">OS</div>
+    <div><div class="person-name">Olga Shemunya</div><div class="person-role">Conference Producer</div></div>
+    <div class="tone-pill">Crisp · Professional</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-olga-hedge">A clean example of risk management done differently.
+
+NEXTPredict hedged its NYC summit with a single $12,000 contract on Kalshi that pays approximately $3M if more than half of JFK's inbound flights are canceled on 21 October. Susquehanna is the market maker. The instrument is a CFTC-regulated swap, with an automatic payout on a measurable trigger.
+
+Practical, transparent, and a fitting story for a prediction markets conference.
+
+https://nextpredict.io/market-news/industry/tarek-mansour-nextpredict-flight-cancellation-hedge/
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-olga-hedge',this)">Copy Post</button>
+    <span class="char-count" id="count-olga-hedge"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="joey" data-name="joey lynch" data-phase="hedge">
+  <div class="card-top">
+    <div class="avatar">JL</div>
+    <div><div class="person-name">Joey Lynch</div><div class="person-role">Junior Event Partnerships Manager</div></div>
+    <div class="tone-pill">Enthusiastic · Junior</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-joey-hedge">This might be the coolest thing I have shared all year.
+
+NEXTPredict hedged its own summit using a prediction market. $12,000 on Kalshi that pays around $3M if JFK grounds more than half its inbound flights on 21 October. Susquehanna took the other side.
+
+A conference about prediction markets, protecting itself with a prediction market. I am genuinely excited to be part of this team and to see everyone at Hudson Yards on 22-23 October.
+
+https://nextpredict.io/market-news/industry/tarek-mansour-nextpredict-flight-cancellation-hedge/
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-joey-hedge',this)">Copy Post</button>
+    <span class="char-count" id="count-joey-hedge"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="iris" data-name="iris den boer" data-phase="hedge">
+  <div class="card-top">
+    <div class="avatar">IB</div>
+    <div><div class="person-name">Iris den Boer</div><div class="person-role">NEXT</div></div>
+    <div class="tone-pill">Clean · Simple</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-iris-hedge">Simple idea, executed well.
+
+NEXTPredict hedged its summit with a $12,000 contract on Kalshi worth about $3M if JFK loses more than half its inbound flights on 21 October. Susquehanna underwrote it. Regulated as a swap, not insurance.
+
+A prediction markets conference using a prediction market. Worth a read.
+
+https://nextpredict.io/market-news/industry/tarek-mansour-nextpredict-flight-cancellation-hedge/
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-iris-hedge',this)">Copy Post</button>
+    <span class="char-count" id="count-iris-hedge"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="raissa" data-name="raissa mangiafico" data-phase="hedge">
+  <div class="card-top">
+    <div class="avatar">RM</div>
+    <div><div class="person-name">Raissa Mangiafico</div><div class="person-role">Event Manager</div></div>
+    <div class="tone-pill">Experience · Insider</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-raissa-hedge">For anyone coming to NEXTPredict, here is a bit of insider comfort.
+
+We have hedged the event against a travel shutdown. $12,000 on Kalshi that pays roughly $3M if more than half of JFK's inbound flights are canceled on 21 October, the main arrival day. If that ever happened, the payout means we could refund attendees and protect the experience rather than scramble.
+
+Good events are built on preparation you never see. This is one of those.
+
+https://nextpredict.io/market-news/industry/tarek-mansour-nextpredict-flight-cancellation-hedge/
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-raissa-hedge',this)">Copy Post</button>
+    <span class="char-count" id="count-raissa-hedge"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="rumen" data-name="rumen aleksandrov" data-phase="hedge">
+  <div class="card-top">
+    <div class="avatar">RA</div>
+    <div><div class="person-name">Rumen Aleksandrov</div><div class="person-role">Production Manager</div></div>
+    <div class="tone-pill">Production · Craft</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-rumen-hedge">In production, you plan for the things nobody wants to think about.
+
+A blizzard or hurricane closing JFK on the main travel day would hit the show hard. So NEXTPredict hedged it: $12,000 on Kalshi, around $3M in cover if more than half of JFK's inbound flights are canceled on 21 October. Susquehanna on the other side.
+
+Protecting the build, and the people who travel for it, is part of the craft.
+
+https://nextpredict.io/market-news/industry/tarek-mansour-nextpredict-flight-cancellation-hedge/
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-rumen-hedge',this)">Copy Post</button>
+    <span class="char-count" id="count-rumen-hedge"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="artem" data-name="artem guzik" data-phase="hedge">
+  <div class="card-top">
+    <div class="avatar">AG</div>
+    <div><div class="person-name">Artem Guzik</div><div class="person-role">Event Coordinator</div></div>
+    <div class="tone-pill">Events · Coordination</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-artem-hedge">Coordinating an event means managing risk you cannot control.
+
+Travel is the big one. NEXTPredict hedged it with a $12,000 contract on Kalshi that pays about $3M if more than half of JFK's inbound flights are canceled on 21 October. Susquehanna underwrote it, and it settles automatically on the trigger.
+
+A smart, practical safety net for the whole team and everyone traveling to Hudson Yards on 22-23 October.
+
+https://nextpredict.io/market-news/industry/tarek-mansour-nextpredict-flight-cancellation-hedge/
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-artem-hedge',this)">Copy Post</button>
+    <span class="char-count" id="count-artem-hedge"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
 
 <!-- ═══════════════════════════════════════════ -->
 <!-- NEW PHASE: EARLY BIRD                       -->
@@ -4634,17 +5120,17 @@ tickets.next.io/NEXTPredict-2026
 <div class="site-footer">
   <div class="footer-inner">
     <div class="footer-brand">NEXT<span>PREDICT</span> 2026</div>
-    <div class="footer-meta" id="footer-meta">Social Surge · Early Bird Phase · June 2026<br>oliver@next.io · Closes 17 July</div>
+    <div class="footer-meta" id="footer-meta">Social Surge · The $3M Hedge · News Surge<br>oliver@next.io · nextpredict.io/market-news</div>
   </div>
 </div>
 
 <script>
-let currentPhase = 'pricerise';
-const ids = ['oliver','stuart','rory','will','nikolai','georgia','ross','rhys','mathias','neil','nicholas','carolina','alina','klara','olga','joey','iris','raissa','rumen'];
+let currentPhase = 'hedge';
+const ids = ['oliver','stuart','rory','will','nikolai','georgia','ross','rhys','mathias','neil','nicholas','carolina','alina','klara','olga','joey','iris','raissa','rumen','artem'];
 
 // init char counts for all cards
 ids.forEach(id => {
-  ['new','old','vip','july4','pricerise1','pricerise2','pricerise3'].forEach(phase => {
+  ['hedge','new','old','vip','july4','pricerise1','pricerise2','pricerise3'].forEach(phase => {
     const el = document.getElementById('post-' + id + '-' + phase);
     const ct = document.getElementById('count-' + id + '-' + phase);
     if (el && ct) ct.textContent = el.innerText.trim().length + ' chars';
@@ -4656,12 +5142,14 @@ document.querySelectorAll('.person-card[data-phase="new"]').forEach(c => c.class
 document.querySelectorAll('.person-card[data-phase="old"]').forEach(c => c.classList.add('hidden'));
 document.querySelectorAll('.person-card[data-phase="vip"]').forEach(c => c.classList.add('hidden'));
 document.querySelectorAll('.person-card[data-phase="july4"]').forEach(c => c.classList.add('hidden'));
+document.querySelectorAll('.person-card[data-phase="pricerise"]').forEach(c => c.classList.add('hidden'));
+document.querySelectorAll('.person-card[data-phase="finalday"]').forEach(c => c.classList.add('hidden'));
 // init tips
 document.getElementById('tips-new').style.display = 'none';
 document.getElementById('tips-old').style.display = 'none';
 document.getElementById('tips-vip').style.display = 'none';
 document.getElementById('tips-july4').style.display = 'none';
-document.getElementById('tips-pricerise').style.display = '';
+document.getElementById('tips-pricerise').style.display = 'none';
 
 function switchPhase(phase, btn) {
   currentPhase = phase;
@@ -4682,7 +5170,9 @@ function switchPhase(phase, btn) {
   document.getElementById('tips-july4').style.display = phase === 'july4' ? '' : 'none';
   document.getElementById('tips-pricerise').style.display = phase === 'pricerise' ? '' : 'none';
   // footer
-  document.getElementById('footer-meta').innerHTML = phase === 'pricerise'
+  document.getElementById('footer-meta').innerHTML = phase === 'hedge'
+    ? 'Social Surge &middot; The $3M Hedge &middot; News Surge<br>oliver@next.io &middot; nextpredict.io/market-news'
+    : phase === 'pricerise'
     ? 'Social Surge &middot; Price Rise &middot; OLIVER10<br>oliver@next.io &middot; Closes 17 July'
     : phase === 'new'
     ? 'Social Surge &middot; Early Bird Phase &middot; July 2026<br>oliver@next.io &middot; Closes 17 July'
