@@ -522,7 +522,7 @@ main {
     <h1 class="header-title">NEXTPREDICT<br><span>SOCIAL SURGE</span></h1>
     <div class="header-meta">
       <div class="hm"><div class="hm-l">Team</div><div class="hm-v">20 People</div></div>
-      <div class="hm"><div class="hm-l">Flash Sale Ends</div><div class="hm-v gold">Fri 2 Oct · 11:59pm ET</div></div>
+      <div class="hm"><div class="hm-l">Status</div><div class="hm-v gold">Conf Only Sold Out</div></div>
       <div class="hm"><div class="hm-l">Event</div><div class="hm-v">22-23 Oct · Hudson Yards, NYC</div></div>
       <div class="hm"><div class="hm-l">Tickets</div><div class="hm-v">tickets.next.io/NEXTPredict-2026</div></div>
     </div>
@@ -532,8 +532,13 @@ main {
 <!-- PHASE SWITCHER -->
 <div class="phase-bar">
   <div class="phase-inner">
-    <button class="phase-btn active" id="phase-btn-flash" onclick="switchPhase('flash',this)">
-      <div class="phase-btn-label">Flash Sale · Live</div>
+    <button class="phase-btn active" id="phase-btn-soldout" onclick="switchPhase('soldout',this)">
+      <div class="phase-btn-label">Sold Out · Live</div>
+      <div class="phase-btn-title">Conference Only Sold Out</div>
+      <div class="phase-btn-sub">5% of tickets left · Full and VIP</div>
+    </button>
+    <button class="phase-btn" id="phase-btn-flash" onclick="switchPhase('flash',this)">
+      <div class="phase-btn-label">Flash Sale · Ended</div>
       <div class="phase-btn-title">$400 Off</div>
       <div class="phase-btn-sub">FLASH-400 · Ends Fri 2 Oct</div>
     </button>
@@ -615,7 +620,490 @@ main {
 <main>
 <div id="no-results">No match - try another name.</div>
 
-<!-- FLASH SALE SURGE (LIVE) - $400 off, ends 2 Oct -->
+<!-- SOLD OUT SURGE (LIVE) - Conference Only sold out, 5% left -->
+
+<div class="person-card" data-person="oliver" data-name="oliver jordan" data-phase="soldout">
+  <div class="card-top">
+    <div class="avatar">OJ</div>
+    <div><div class="person-name">Oliver Jordan</div><div class="person-role">Growth Marketing Manager</div></div>
+    <div class="tone-pill">Personal · Narrative</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-oliver-soldout">Conference Only passes for NEXTPredict are now sold out.
+
+Only 5% of all tickets remain, and what is left is Full Event and VIP.
+
+22-23 October, Convene 30 Hudson Yards, New York. That is this week.
+
+If you have been waiting to decide, this is the moment.
+
+tickets.next.io/NEXTPredict-2026
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-oliver-soldout',this)">Copy Post</button>
+    <a class="copy-btn" href="image.png" download="NEXTPredict_SoldOut.png" style="text-decoration:none;display:inline-block">Download Image</a>
+    <span class="char-count" id="count-oliver-soldout"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="stuart" data-name="stuart crowley" data-phase="soldout">
+  <div class="card-top">
+    <div class="avatar">SC</div>
+    <div><div class="person-name">Stuart Crowley</div><div class="person-role">Commercial Oversight &amp; Brand</div></div>
+    <div class="tone-pill">Proud · Structured</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-stuart-soldout">A milestone for NEXTPredict: Conference Only passes are sold out.
+
+Where things stand:
+- 5% of all tickets remain
+- Full Event and VIP passes are still open
+- 22-23 October, Convene 30 Hudson Yards, New York
+
+The World's Prediction Markets Summit is almost here.
+
+tickets.next.io/NEXTPredict-2026
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-stuart-soldout',this)">Copy Post</button>
+    <a class="copy-btn" href="image.png" download="NEXTPredict_SoldOut.png" style="text-decoration:none;display:inline-block">Download Image</a>
+    <span class="char-count" id="count-stuart-soldout"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="rory" data-name="rory credland" data-phase="soldout">
+  <div class="card-top">
+    <div class="avatar">RC</div>
+    <div><div class="person-name">Rory Credland</div><div class="person-role">Sales</div></div>
+    <div class="tone-pill">Sharp · Financial</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-rory-soldout">5% of tickets left.
+
+Conference Only is sold out. The remaining inventory is Full Event and VIP.
+
+When supply runs this thin, the last units go quickly. 22-23 October, New York.
+
+tickets.next.io/NEXTPredict-2026
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-rory-soldout',this)">Copy Post</button>
+    <a class="copy-btn" href="image.png" download="NEXTPredict_SoldOut.png" style="text-decoration:none;display:inline-block">Download Image</a>
+    <span class="char-count" id="count-rory-soldout"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="will" data-name="will purchase" data-phase="soldout">
+  <div class="card-top">
+    <div class="avatar">WP</div>
+    <div><div class="person-name">Will Purchase</div><div class="person-role">Sales</div></div>
+    <div class="tone-pill">Analytical · Numbered</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-will-soldout">NEXTPredict, this week in numbers:
+
+1. Conference Only passes: sold out
+2. Tickets remaining: 5% of the total
+3. Still available: Full Event and VIP
+4. Dates: 22-23 October, Convene 30 Hudson Yards
+
+tickets.next.io/NEXTPredict-2026
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-will-soldout',this)">Copy Post</button>
+    <a class="copy-btn" href="image.png" download="NEXTPredict_SoldOut.png" style="text-decoration:none;display:inline-block">Download Image</a>
+    <span class="char-count" id="count-will-soldout"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="nikolai" data-name="nikolai dubikaytis" data-phase="soldout">
+  <div class="card-top">
+    <div class="avatar">ND</div>
+    <div><div class="person-name">Nikolai Dubikaytis</div><div class="person-role">Sales</div></div>
+    <div class="tone-pill">Momentum · Punchy</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-nikolai-soldout">Momentum check on NEXTPredict.
+
+Conference Only: sold out.
+Tickets left overall: 5%.
+Still open: Full Event and VIP.
+
+New York, 22-23 October. Be in the room.
+
+tickets.next.io/NEXTPredict-2026
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-nikolai-soldout',this)">Copy Post</button>
+    <a class="copy-btn" href="image.png" download="NEXTPredict_SoldOut.png" style="text-decoration:none;display:inline-block">Download Image</a>
+    <span class="char-count" id="count-nikolai-soldout"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="georgia" data-name="georgia bloomer" data-phase="soldout">
+  <div class="card-top">
+    <div class="avatar">GB</div>
+    <div><div class="person-name">Georgia Bloomer</div><div class="person-role">Sales &amp; Commercial</div></div>
+    <div class="tone-pill">Commercial · Question Hook</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-georgia-soldout">Still thinking about NEXTPredict?
+
+Conference Only passes are sold out and only 5% of all tickets remain. Full Event and VIP are what is left.
+
+The summit runs 22-23 October at Convene 30 Hudson Yards, New York. If you want a seat, this is the week to take it.
+
+tickets.next.io/NEXTPredict-2026
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-georgia-soldout',this)">Copy Post</button>
+    <a class="copy-btn" href="image.png" download="NEXTPredict_SoldOut.png" style="text-decoration:none;display:inline-block">Download Image</a>
+    <span class="char-count" id="count-georgia-soldout"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="ross" data-name="ross stafford" data-phase="soldout">
+  <div class="card-top">
+    <div class="avatar">RS</div>
+    <div><div class="person-name">Ross Stafford</div><div class="person-role">Sales</div></div>
+    <div class="tone-pill">Ultra-Short · Direct</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-ross-soldout">Conference Only: sold out.
+5% of tickets left.
+Full Event and VIP only.
+
+22-23 October, New York.
+
+tickets.next.io/NEXTPredict-2026
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-ross-soldout',this)">Copy Post</button>
+    <a class="copy-btn" href="image.png" download="NEXTPredict_SoldOut.png" style="text-decoration:none;display:inline-block">Download Image</a>
+    <span class="char-count" id="count-ross-soldout"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="rhys" data-name="rhys jones" data-phase="soldout">
+  <div class="card-top">
+    <div class="avatar">RJ</div>
+    <div><div class="person-name">Rhys Jones</div><div class="person-role">Sales</div></div>
+    <div class="tone-pill">Networking · The Room</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-rhys-soldout">The room at NEXTPredict is nearly full.
+
+Conference Only passes are sold out and 5% of all tickets remain, Full Event and VIP only.
+
+The value of a summit is who you get to sit down with. Two days, 22-23 October, Convene 30 Hudson Yards.
+
+tickets.next.io/NEXTPredict-2026
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-rhys-soldout',this)">Copy Post</button>
+    <a class="copy-btn" href="image.png" download="NEXTPredict_SoldOut.png" style="text-decoration:none;display:inline-block">Download Image</a>
+    <span class="char-count" id="count-rhys-soldout"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="mathias" data-name="mathias massoue" data-phase="soldout">
+  <div class="card-top">
+    <div class="avatar">MM</div>
+    <div><div class="person-name">Mathias Massoue</div><div class="person-role">Sales</div></div>
+    <div class="tone-pill">Forward-Looking · Big Picture</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-mathias-soldout">Prediction markets are one of the fastest-moving conversations in finance right now.
+
+NEXTPredict is where that conversation happens in person: 22-23 October, Convene 30 Hudson Yards, New York.
+
+Conference Only passes are sold out. 5% of all tickets remain, Full Event and VIP only.
+
+tickets.next.io/NEXTPredict-2026
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-mathias-soldout',this)">Copy Post</button>
+    <a class="copy-btn" href="image.png" download="NEXTPredict_SoldOut.png" style="text-decoration:none;display:inline-block">Download Image</a>
+    <span class="char-count" id="count-mathias-soldout"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="neil" data-name="neil judson" data-phase="soldout">
+  <div class="card-top">
+    <div class="avatar">NJ</div>
+    <div><div class="person-name">Neil Judson</div><div class="person-role">Sales</div></div>
+    <div class="tone-pill">Industry First · Milestone</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-neil-soldout">A milestone for the first summit dedicated to prediction markets: Conference Only passes are sold out.
+
+5% of all tickets remain, Full Event and VIP only.
+
+22-23 October, Convene 30 Hudson Yards, New York.
+
+tickets.next.io/NEXTPredict-2026
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-neil-soldout',this)">Copy Post</button>
+    <a class="copy-btn" href="image.png" download="NEXTPredict_SoldOut.png" style="text-decoration:none;display:inline-block">Download Image</a>
+    <span class="char-count" id="count-neil-soldout"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="nicholas" data-name="nicholas giangreco" data-phase="soldout">
+  <div class="card-top">
+    <div class="avatar">NG</div>
+    <div><div class="person-name">Nicholas Giangreco</div><div class="person-role">Sales</div></div>
+    <div class="tone-pill">Institutional · Signal</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-nicholas-soldout">A signal worth noting: Conference Only passes for NEXTPredict have sold out, and 5% of all tickets remain.
+
+If you are on an institutional desk and have been weighing it up, Full Event and VIP are the two options left.
+
+22-23 October, New York.
+
+tickets.next.io/NEXTPredict-2026
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-nicholas-soldout',this)">Copy Post</button>
+    <a class="copy-btn" href="image.png" download="NEXTPredict_SoldOut.png" style="text-decoration:none;display:inline-block">Download Image</a>
+    <span class="char-count" id="count-nicholas-soldout"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="carolina" data-name="carolina duque" data-phase="soldout">
+  <div class="card-top">
+    <div class="avatar">CD</div>
+    <div><div class="person-name">Carolina Duque</div><div class="person-role">Sales &amp; Commercial</div></div>
+    <div class="tone-pill">Warm · Community</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-carolina-soldout">The prediction markets community is turning out for NEXTPredict.
+
+Conference Only passes are sold out and 5% of all tickets remain. Full Event and VIP are still open if you want to be in the room with them.
+
+Hope to see you in New York, 22-23 October.
+
+tickets.next.io/NEXTPredict-2026
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-carolina-soldout',this)">Copy Post</button>
+    <a class="copy-btn" href="image.png" download="NEXTPredict_SoldOut.png" style="text-decoration:none;display:inline-block">Download Image</a>
+    <span class="char-count" id="count-carolina-soldout"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="alina" data-name="alina moskalova" data-phase="soldout">
+  <div class="card-top">
+    <div class="avatar">AM</div>
+    <div><div class="person-name">Alina Moskalova</div><div class="person-role">Sales</div></div>
+    <div class="tone-pill">Short · Warm</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-alina-soldout">Conference Only passes for NEXTPredict are sold out.
+
+Only 5% of tickets remain, Full Event and VIP. Would love to see you in New York on 22-23 October.
+
+tickets.next.io/NEXTPredict-2026
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-alina-soldout',this)">Copy Post</button>
+    <a class="copy-btn" href="image.png" download="NEXTPredict_SoldOut.png" style="text-decoration:none;display:inline-block">Download Image</a>
+    <span class="char-count" id="count-alina-soldout"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="klara" data-name="klara schoonraad" data-phase="soldout">
+  <div class="card-top">
+    <div class="avatar">KS</div>
+    <div><div class="person-name">Klara Schoonraad</div><div class="person-role">Conference Producer</div></div>
+    <div class="tone-pill">Behind the Scenes · Personal</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-klara-soldout">The final days before a conference are a blur of details, and this week there is good news to go with them: Conference Only passes are sold out.
+
+5% of all tickets remain, Full Event and VIP only. We are ready for 22-23 October at Convene 30 Hudson Yards.
+
+tickets.next.io/NEXTPredict-2026
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-klara-soldout',this)">Copy Post</button>
+    <a class="copy-btn" href="image.png" download="NEXTPredict_SoldOut.png" style="text-decoration:none;display:inline-block">Download Image</a>
+    <span class="char-count" id="count-klara-soldout"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="olga" data-name="olga shemunya" data-phase="soldout">
+  <div class="card-top">
+    <div class="avatar">OS</div>
+    <div><div class="person-name">Olga Shemunya</div><div class="person-role">Conference Producer</div></div>
+    <div class="tone-pill">Crisp · Professional</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-olga-soldout">NEXTPredict update.
+
+Conference Only passes: sold out.
+Remaining: 5% of all tickets, Full Event and VIP.
+
+The program runs across two days, 22-23 October, at Convene 30 Hudson Yards, New York.
+
+tickets.next.io/NEXTPredict-2026
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-olga-soldout',this)">Copy Post</button>
+    <a class="copy-btn" href="image.png" download="NEXTPredict_SoldOut.png" style="text-decoration:none;display:inline-block">Download Image</a>
+    <span class="char-count" id="count-olga-soldout"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="joey" data-name="joey lynch" data-phase="soldout">
+  <div class="card-top">
+    <div class="avatar">JL</div>
+    <div><div class="person-name">Joey Lynch</div><div class="person-role">Junior Event Partnerships Manager</div></div>
+    <div class="tone-pill">Enthusiastic · Junior</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-joey-soldout">Big news from NEXTPredict: Conference Only passes are officially sold out!
+
+Only 5% of all tickets remain, Full Event and VIP. So excited for 22-23 October in New York.
+
+tickets.next.io/NEXTPredict-2026
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-joey-soldout',this)">Copy Post</button>
+    <a class="copy-btn" href="image.png" download="NEXTPredict_SoldOut.png" style="text-decoration:none;display:inline-block">Download Image</a>
+    <span class="char-count" id="count-joey-soldout"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="iris" data-name="iris den boer" data-phase="soldout">
+  <div class="card-top">
+    <div class="avatar">IB</div>
+    <div><div class="person-name">Iris den Boer</div><div class="person-role">NEXT</div></div>
+    <div class="tone-pill">Clean · Simple</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-iris-soldout">NEXTPredict. 22-23 October. New York.
+
+Conference Only is sold out.
+5% of all tickets remain.
+Full Event and VIP are available.
+
+tickets.next.io/NEXTPredict-2026
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-iris-soldout',this)">Copy Post</button>
+    <a class="copy-btn" href="image.png" download="NEXTPredict_SoldOut.png" style="text-decoration:none;display:inline-block">Download Image</a>
+    <span class="char-count" id="count-iris-soldout"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="raissa" data-name="raissa mangiafico" data-phase="soldout">
+  <div class="card-top">
+    <div class="avatar">RM</div>
+    <div><div class="person-name">Raissa Mangiafico</div><div class="person-role">Event Manager</div></div>
+    <div class="tone-pill">Experience · Insider</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-raissa-soldout">Two days, one venue, a room full of people who work in prediction markets.
+
+Conference Only passes are sold out. 5% of all tickets remain, Full Event and VIP only.
+
+See you at Convene 30 Hudson Yards, 22-23 October.
+
+tickets.next.io/NEXTPredict-2026
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-raissa-soldout',this)">Copy Post</button>
+    <a class="copy-btn" href="image.png" download="NEXTPredict_SoldOut.png" style="text-decoration:none;display:inline-block">Download Image</a>
+    <span class="char-count" id="count-raissa-soldout"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="rumen" data-name="rumen aleksandrov" data-phase="soldout">
+  <div class="card-top">
+    <div class="avatar">RA</div>
+    <div><div class="person-name">Rumen Aleksandrov</div><div class="person-role">Production Manager</div></div>
+    <div class="tone-pill">Production · Craft</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-rumen-soldout">A lot of work happens out of sight before the doors open.
+
+Doors open 22 October at Convene 30 Hudson Yards, and Conference Only passes are already sold out. 5% of all tickets remain, Full Event and VIP only.
+
+tickets.next.io/NEXTPredict-2026
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-rumen-soldout',this)">Copy Post</button>
+    <a class="copy-btn" href="image.png" download="NEXTPredict_SoldOut.png" style="text-decoration:none;display:inline-block">Download Image</a>
+    <span class="char-count" id="count-rumen-soldout"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<div class="person-card" data-person="artem" data-name="artem guzik" data-phase="soldout">
+  <div class="card-top">
+    <div class="avatar">AG</div>
+    <div><div class="person-name">Artem Guzik</div><div class="person-role">Event Coordinator</div></div>
+    <div class="tone-pill">Events · Coordination</div>
+  </div>
+  <div class="post-body"><div class="post-copy" id="post-artem-soldout">Event week is almost here.
+
+The headline: Conference Only passes for NEXTPredict are sold out and 5% of all tickets remain. Full Event and VIP are still available.
+
+22-23 October, Convene 30 Hudson Yards, New York.
+
+tickets.next.io/NEXTPredict-2026
+
+#PredictionMarkets #NEXTPredict</div></div>
+  <div class="tags"><span class="tag">#PredictionMarkets</span><span class="tag">#NEXTPredict</span></div>
+  <div class="card-foot">
+    <button class="copy-btn" onclick="copyPost('post-artem-soldout',this)">Copy Post</button>
+    <a class="copy-btn" href="image.png" download="NEXTPredict_SoldOut.png" style="text-decoration:none;display:inline-block">Download Image</a>
+    <span class="char-count" id="count-artem-soldout"></span>
+    <span class="li-limit">3,000 char limit</span>
+  </div>
+</div>
+
+<!-- FLASH SALE SURGE (ENDED) - $400 off, ends 2 Oct -->
 
 <div class="person-card" data-person="oliver" data-name="oliver jordan" data-phase="flash">
   <div class="card-top">
@@ -5807,6 +6295,17 @@ tickets.next.io/NEXTPredict-2026
 
 
 <!-- TIPS -->
+<div class="tips-section" id="tips-soldout">
+  <div class="tips-heading">Before you post</div>
+  <div class="tips-grid">
+    <div class="tip"><strong>Attach the artwork</strong>Tap Download Image on your card, then attach it when composing. Posts with images get significantly more reach.</div>
+    <div class="tip"><strong>Post today</strong>The summit is 22-23 October. Post as soon as you can so people still have time to buy.</div>
+    <div class="tip"><strong>Stagger it</strong>Spread posts across the team through the day rather than all at once.</div>
+    <div class="tip"><strong>Say it right</strong>Conference Only is sold out and 5% of all tickets remain. Only Full Event and VIP are available. No codes, no prices.</div>
+    <div class="tip"><strong>Engage fast</strong>Reply to every comment within 60 mins. Early engagement drives reach.</div>
+  </div>
+</div>
+
 <div class="tips-section" id="tips-flash">
   <div class="tips-heading">Before you post</div>
   <div class="tips-grid">
@@ -5882,17 +6381,17 @@ tickets.next.io/NEXTPredict-2026
 <div class="site-footer">
   <div class="footer-inner">
     <div class="footer-brand">NEXT<span>PREDICT</span> 2026</div>
-    <div class="footer-meta" id="footer-meta">Social Surge &middot; $400 Flash Sale &middot; FLASH-400<br>oliver@next.io &middot; Ends Fri 2 Oct, 11:59pm ET</div>
+    <div class="footer-meta" id="footer-meta">Social Surge &middot; Conference Only Sold Out<br>oliver@next.io &middot; 5% of tickets left</div>
   </div>
 </div>
 
 <script>
-let currentPhase = 'flash';
+let currentPhase = 'soldout';
 const ids = ['oliver','stuart','rory','will','nikolai','georgia','ross','rhys','mathias','neil','nicholas','carolina','alina','klara','olga','joey','iris','raissa','rumen','artem'];
 
 // init char counts for all cards
 ids.forEach(id => {
-  ['flash','hedge','new','old','vip','july4','pricerise1','pricerise2','pricerise3'].forEach(phase => {
+  ['soldout','flash','hedge','new','old','vip','july4','pricerise1','pricerise2','pricerise3'].forEach(phase => {
     const el = document.getElementById('post-' + id + '-' + phase);
     const ct = document.getElementById('count-' + id + '-' + phase);
     if (el && ct) ct.textContent = el.innerText.trim().length + ' chars';
@@ -5907,7 +6406,9 @@ document.querySelectorAll('.person-card[data-phase="july4"]').forEach(c => c.cla
 document.querySelectorAll('.person-card[data-phase="pricerise"]').forEach(c => c.classList.add('hidden'));
 document.querySelectorAll('.person-card[data-phase="finalday"]').forEach(c => c.classList.add('hidden'));
 document.querySelectorAll('.person-card[data-phase="hedge"]').forEach(c => c.classList.add('hidden'));
+document.querySelectorAll('.person-card[data-phase="flash"]').forEach(c => c.classList.add('hidden'));
 // init tips
+document.getElementById('tips-flash').style.display = 'none';
 document.getElementById('tips-new').style.display = 'none';
 document.getElementById('tips-old').style.display = 'none';
 document.getElementById('tips-vip').style.display = 'none';
@@ -5933,8 +6434,11 @@ function switchPhase(phase, btn) {
   document.getElementById('tips-july4').style.display = phase === 'july4' ? '' : 'none';
   document.getElementById('tips-pricerise').style.display = phase === 'pricerise' ? '' : 'none';
   document.getElementById('tips-flash').style.display = phase === 'flash' ? '' : 'none';
+  document.getElementById('tips-soldout').style.display = phase === 'soldout' ? '' : 'none';
   // footer
-  document.getElementById('footer-meta').innerHTML = phase === 'flash'
+  document.getElementById('footer-meta').innerHTML = phase === 'soldout'
+    ? 'Social Surge &middot; Conference Only Sold Out<br>oliver@next.io &middot; 5% of tickets left'
+    : phase === 'flash'
     ? 'Social Surge &middot; $400 Flash Sale &middot; FLASH-400<br>oliver@next.io &middot; Ends Fri 2 Oct, 11:59pm ET'
     : phase === 'hedge'
     ? 'Social Surge &middot; The $3M Hedge &middot; News Surge<br>oliver@next.io &middot; nextpredict.io/market-news'
